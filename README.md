@@ -180,3 +180,8 @@ python main.py
 ---
 
 **Developed as an academic project focused on improving document retrieval and content organization through multilingual semantic embeddings.**
+
+**Developed by**
+- Praveena D
+- Jude Tarun
+- Srinithi Muthukumar
